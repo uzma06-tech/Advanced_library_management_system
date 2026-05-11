@@ -1,0 +1,66 @@
+[
+    {
+        "id": "101",
+        "title": "Python basics",
+        "author": "Guido van Rossum",
+        "available": false,
+        "issued_to": "uzma khan",
+        "issue_date": "11-05-2026"
+    },
+    {
+        "id": "102",
+        "title": "Introduction to bioinformatics",
+        "author": "Arthur M.Lesk",
+        "available": false,
+        "issued_to": "fayza ali",
+        "issue_date": "11-05-2026"
+    },
+    {
+        "id": "103",
+        "title": "Introduction to Algorithms",
+        "author": "Thomas H. Cormen",
+        "available": true,
+        "issued_to": "",
+        "issue_date": ""
+    },
+    {
+        "id": "104",
+        "title": "Computer netwroks",
+        "author": "Andrew Tanenbaum",
+        "available": true,
+        "issued_to": "",
+        "issue_date": ""
+    },
+    {
+        "id": "105",
+        "title": "Database System",
+        "author": "Korth",
+        "available": false,
+        "issued_to": "fayza ali",
+        "issue_date": "11-05-2026"
+    },
+    {
+        "id": "106",
+        "title": "Artificial Intelligence ",
+        "author": "Stuart Russell",
+        "available": true,
+        "issued_to": "",
+        "issue_date": ""
+    },
+    {
+        "id": "107",
+        "title": "Machine Learning",
+        "author": "Tom Mitchell",
+        "available": true,
+        "issued_to": "",
+        "issue_date": ""
+    },
+    {
+        "id": "108",
+        "title": "Cyber security ",
+        "author": "William Stallings",
+        "available": true,
+        "issued_to": "",
+        "issue_date": ""
+    }
+]
